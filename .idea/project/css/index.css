@@ -1,0 +1,387 @@
+*
+{
+    margin:0;
+    padding:0;
+    font-family:微软雅黑 sans-serif;
+    color:#333333;
+}
+div
+{ /*当元素的内容超出其设定的尺寸范围时，裁剪并隐藏超出边界的部分，且不显示滚动条*/
+    overflow:hidden;
+}
+
+header
+{
+    width:1650px;
+    text-align:center;
+    height:60px;
+    border:0 auto 1px;
+    border-bottom-style:solid;
+    border-bottom-color:#EBCA60;
+    padding:0 auto;
+    margin:0 auto 1px;
+    cursor:pointer;
+}
+main
+{
+    width:1650px;
+    text-align:center;
+    border:0 auto 1px;
+    border-left-style:solid;
+    border-left-color:#EBCA60;
+    border-right-style:solid;
+    border-right-color:#EBCA60;
+    padding:0 auto;
+    margin:0 auto;
+}
+
+.NavigationBar
+{
+    width:1650px;
+    list-style:none;
+    font-weight:bold;
+}
+.NavigationBar>ul
+{
+    display:flex;
+    list-style-type:none;
+    margin:0;
+    padding:0;
+    height:42px;
+    position:relative;
+    padding-bottom:50px; /*预留空间给子导航栏*/
+}
+.NavigationBar>ul>li
+{
+    flex-basis:0%;
+    flex-grow:1;
+    flex-shrink:1;
+    text-align:center;
+    border-bottom:1px solid #CDCDCD;
+}
+.NavigationBar>ul>li>a
+{
+    font-weight:bold;
+    display:block;
+    width:100%;
+    height:42px;
+    line-height:42px;
+    border-right:1px solid #CDCDCD;
+    border-left:1px solid #CDCDCD;
+}
+.NavigationBar a:link, .NavigationBar a:visited
+{
+    color:#504D4D;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:bold;
+}
+.NavigationBar>ul>li:hover
+{
+    color:#FF8C00;
+    background-color:#FFE4B5;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:bold;
+}
+
+.NavigationBar>ul>li>ul
+{
+    display:none;
+    list-style-type:none;
+    position:absolute;
+    top:42px; /*贴在主导航栏NavigationBar>ul>正下方*/
+    left:0;
+    bottom:0;
+    width:100%;
+    margin:0;
+    padding:0;
+    align-items:center;
+}
+.NavigationBar>ul>li:not(:first-child)>ul
+{
+    display:none;
+}
+.NavigationBar>ul>li:hover>ul
+{
+    display:flex;
+    background-color:#FFE4B5;
+}
+.NavigationBar>ul>li>ul>li
+{
+    flex-basis:0%;
+    flex-grow:1;
+    flex-shrink:1;
+    text-align:center;
+}
+
+.banner_videos
+{
+    background-color:#E5E5E5;
+    vertical-align:"top";
+    width:1650px;
+}
+.banner_videos a:not(:first-child)
+{
+    display:none;
+}
+
+.middle_table
+{
+    width:1650px;
+    text-align:center;
+    border:1px auto 0;
+    padding:0;
+    margin:10px auto 0;
+    background-color:#FFFFFF;
+}
+.middle_table>tbody>tr>td:nth-child(1)
+{
+    width:550px;
+    vertical-align:top;
+}
+.middle_table>tbody>tr>td:nth-child(2)
+{
+    width:700px;
+    vertical-align:top;
+}
+.middle_table>tbody>tr>td:nth-child(3)
+{
+    width:400px;
+    vertical-align:top;
+}
+
+.middle_table_primary_recommend th
+{
+    font-size:30px;
+    height:50px;
+    line-height:50px;
+    text-align:left;
+    border:0;
+    margin:0;
+}
+.middle_table_primary_recommend thead td
+{
+    text-align:right;
+    border:0;
+    border-spacing:0;
+    padding:0;
+    margin:0;
+}
+.middle_table_primary_recommend tbody img
+{
+    width:500px;
+    height:500px;
+    border:0;
+    padding:0;
+    margin:0;
+}
+.middle_table_primary_recommend tbody>tr:nth-child(2) a
+{
+    font-weight:bold;
+    font-size:24px;
+    vertical-align:top;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+}
+.middle_table_primary_recommend tbody>tr:nth-child(3) td
+{
+    vertical-align:top;
+    font-size:16px;
+    text-align:center;
+    color:#7A7A7A;
+}
+
+.search_bar
+{
+    height:100px;
+    margin:0 auto;
+}
+.search_bar th
+{
+    font-size:18px;
+    text-align:center;
+}
+.search_bar tbody div
+{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.search_bar tbody div span,.search_bar tbody div img,.search_bar tbody div input,.search_bar tbody div button
+{
+    height:50px;
+}
+.search_bar tbody div span
+{
+    margin-right:5px;
+}
+.search_bar tbody div input
+{
+    font-size:24px;
+    width:600px;
+}
+.search_bar tbody div button
+{
+    margin-left:5px;
+    width:50px;
+}
+
+.middle_table_secondary_recommend
+{
+    border:0;
+    margin:0;
+}
+.middle_table_secondary_recommend tbody table tbody img
+{
+    width:167px;
+    height:167px;
+    text-align:center;
+    border:0;
+    padding:0;
+    margin-left:15px;
+    margin-right:15px;
+}
+.middle_table_secondary_recommend tbody>tr:nth-child(2) table tbody img
+{
+    margin-top:10px;
+}
+.middle_table_secondary_recommend tbody table tbody>tr:nth-child(2) a
+{
+    font-weight:bold;
+    font-size:18px;
+    text-align:center;
+    vertical-align:top;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+}
+.middle_table_secondary_recommend tbody table tbody>tr:nth-child(3) td
+{
+    vertical-align:top;
+    font-size:14px;
+    text-align:center;
+    color:#666666;
+}
+
+.heatscores_ranking
+{
+    float:center;
+    margin:0 auto;
+}
+.heatscores_ranking>tobdy table>tbody>tr
+{
+    height:36px;
+    line-height:36px;
+}
+.heatscores_ranking>tbody table>tbody a
+{
+    font-size:20px;
+    color:#8B4513;
+}
+.heatscores_ranking>tbody table>tbody a.active
+{
+    display:block;
+    colors:#66CCFF;
+    cursor:pointer;
+}
+
+.tag_scroll
+{
+    height:120px;
+    overflow:hidden;
+}
+.tag_scroll>ul
+{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-rows:repeat(5,auto);
+}
+.tag_scroll li
+{
+    height:18px;
+    line-height:18px;
+    text-align:left;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+    list-style:none;
+}
+.tag_scroll a
+{
+    font-size:16px;
+    text-decoration:none;
+}
+.tag_scroll a:hover
+{
+    color:#006400
+}
+
+.bottom_table
+{
+    width:1650px;
+    height:264px;
+    text-align:center;
+    border:0 auto;
+    border-spacing:0;
+    padding:0;
+    margin:0 auto;
+    background-color:#FFFFFF;
+    overflow:hidden;
+}
+.bottom_table>table
+{
+    width:100%;
+    border-spacing:0;
+    padding:0;
+}
+.bottom_table>table>tr>td>table
+{
+    padding:0;
+    border-spacing:0;
+}
+.bottom_table>table>tr>td>table>tr>td
+{
+    width:200px;
+    height:200px;
+    padding-right:10px;
+}
+.bottom_table>table>tr>td>table>tr>td>a>img
+{
+    width:200px;
+    height:200px;
+    border:0;
+}
+
+.footer
+{
+    width:1650px;
+    text-align:center;
+    font-size:14px;
+    color:#000000;
+    margin:10px auto;
+}
+.footer ul
+{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    list-style-type:none;
+}
+.footer li
+{
+    display:flex;
+    align-items:center;
+}
+.footer li:not(:last-child)::after
+{ /*用伪元素生成竖线分割符*/
+    content:"|";
+    color:#111111;
+    margin:0 20px;
+}
+.footer a:hover
+{
+    color:#696969;
+}
+.footer a
+{
+    text-decoration:none;
+}

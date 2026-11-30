@@ -1,0 +1,23 @@
+.ranking_filter
+{
+    width:1650px;
+    margin:0 auto;
+    text-align:left;
+}
+.ranking_filter th
+{
+    text-align:center;
+    width:140px;
+    height:40px;
+    line-height:40px;
+    margin-top:10px;
+    font-size:16px;
+}
+.ranking_filter td
+{
+    width:100px;
+    float:center;
+    height:20px;
+    line-height:20px;
+    font-size:14px;
+}
